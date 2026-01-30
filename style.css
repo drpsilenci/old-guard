@@ -1,0 +1,236 @@
+/* style.css */
+
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    background-color: #fff;
+    color: #fff;
+}
+
+/* Navbar */
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #000;
+    padding: 20px 20px; /* Ajuste o padding para o tamanho que quer */
+    position: fixed; /* Isso a torna fixa no topo */
+    width: 100%; /* Ocupa toda a largura */
+    top: 0; /* Cola no topo da viewport */
+    z-index: 1000; /* Garante que fique sobre outros elementos */
+    
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    margin: 0; /* Remove margens extras */
+}
+
+.nav-links li {
+    margin-right: 15px;
+}
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+    text-transform: uppercase;
+}
+
+.sale {
+    color: red !important;
+}
+
+.logo {
+    font-size: 28px;            /* aumenta um pouco para dar destaque */
+    font-weight: bold;           /* mantém o destaque */
+    color: #fff;
+    text-transform: uppercase;
+    text-decoration: none;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    font-family: 'Impact', sans-serif;  /* fonte estilo Racionais */
+    letter-spacing: 2px;         /* espaçamento entre letras */
+}
+
+
+.logo:hover {
+    opacity: 0.8;
+}
+
+.icons {
+    display: flex;
+    margin: 0; /* Remove margens extras */
+}
+
+.icons img {
+    width: 24px;   /* define o tamanho que você quiser */
+    height: 24px;
+    display: block; /* evita que fique desalinhado com o link */
+}
+
+.icons a + a {
+    margin-left: 15px; /* aplica margem apenas entre os ícones, não no primeiro */
+}
+
+
+/* Hero Section */
+/* Hero Section */
+/* ===== HERO SECTION AJUSTADA ===== */
+/* ================== Ajuste para navbar fixa ================== */
+/* ================== Ajuste para navbar fixa ================== */
+
+/* Compensa a altura da navbar fixa para que a hero e o conteúdo não fiquem atrás dela */
+body {
+    padding-top: 80px; /* altura da navbar no desktop */
+}
+
+/* Hero Section */
+.hero {
+    height: 60vh; /* Mantém a altura original */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0; 
+}
+
+.hero-image {
+    width: 100%;
+    height: auto;
+    max-height: 100%;
+    object-fit: cover;
+    border-radius: 0;
+}
+
+/* Launches Section */
+.launches {
+    padding: 20px 20px; /* Diminui espaço entre hero e camisetas */
+    background-color: #fff;
+    color: #000;
+}
+
+/* ================== Ajuste específico para celular ================== */
+@media (max-width: 768px) {
+    body {
+        padding-top: 60px; /* navbar menor no celular */
+    }
+
+    .hero {
+        height: auto; /* deixa a altura da hero natural */
+        padding: 20px 10px; /* reduz espaço extra */
+    }
+
+    .hero-image {
+        max-height: none; /* garante que a imagem não seja cortada */
+    }
+
+    .launches {
+        padding-top: 20px; /* mantém as camisetas próximas da hero */
+    }
+}
+
+
+.launches-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.launches-header h2 {
+    font-size: 24px;
+    text-transform: uppercase;
+}
+
+.view-all {
+    color: #000;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.product {
+    text-align: center;
+    text-decoration: none;
+}
+
+.product img {
+    width: 100%;
+    height: auto;
+    background-color: #f0f0f0; /* Placeholder */
+}
+
+.product h3 {
+    font-size: 14px;
+    margin: 10px 0 5px;
+    color: #000;
+    text-decoration: none;
+}
+
+.product p {
+    font-size: 12px;
+    color: #000;
+    text-decoration: none;
+    
+}
+
+/* Responsividade para celular */
+/* ================= PRODUTOS RESPONSIVOS ================= */
+
+/* Tablet */
+@media (max-width: 768px) {
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .product h3 {
+        font-size: 13px;
+    }
+
+    .product p {
+        font-size: 12px;
+    }
+}
+
+/* Celular */
+@media (max-width: 480px) {
+    .product-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .product h3 {
+        font-size: 14px;
+    }
+
+    .product p {
+        font-size: 13px;
+    }
+}
+
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: green;
+    color: #fff;
+    padding: 15px;
+    border-radius: 50%;
+    text-decoration: none;
+    font-size: 24px;
+}
